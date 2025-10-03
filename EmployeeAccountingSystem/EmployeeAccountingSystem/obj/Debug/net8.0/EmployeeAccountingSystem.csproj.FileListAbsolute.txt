@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\bin\Debug\net8.0\EmployeeAccountingSystem.exe
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\bin\Debug\net8.0\EmployeeAccountingSystem.deps.json
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\bin\Debug\net8.0\EmployeeAccountingSystem.runtimeconfig.json
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\bin\Debug\net8.0\EmployeeAccountingSystem.dll
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\bin\Debug\net8.0\EmployeeAccountingSystem.pdb
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\obj\Debug\net8.0\EmployeeAccountingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\obj\Debug\net8.0\EmployeeAccountingSystem.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\obj\Debug\net8.0\EmployeeAccountingSystem.AssemblyInfo.cs
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\obj\Debug\net8.0\EmployeeAccountingSystem.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\obj\Debug\net8.0\EmployeeAccountingSystem.dll
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\obj\Debug\net8.0\refint\EmployeeAccountingSystem.dll
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\obj\Debug\net8.0\EmployeeAccountingSystem.pdb
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\obj\Debug\net8.0\EmployeeAccountingSystem.genruntimeconfig.cache
+C:\Users\user\Desktop\Lab VS\EmployeeAccountingSystem\EmployeeAccountingSystem\obj\Debug\net8.0\ref\EmployeeAccountingSystem.dll
